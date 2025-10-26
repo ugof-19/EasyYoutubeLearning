@@ -80,7 +80,8 @@ const handleParse = async () => {
 
   try {
     // 新增：用 Axios 发送 POST 请求到后端
-    const response = await axios.post('http://localhost:8080/api/parse-video', {
+    // const response = await axios.post('http://localhost:8080/api/parse-video', {
+    const response = await axios.post('https://9d80abc502d5.ngrok-free.app/api/parse-video', {
       //const response = await axios.post('https://easyyoutube.loca.lt/api/parse-video', {
       url: videoUrl.value,
     })
